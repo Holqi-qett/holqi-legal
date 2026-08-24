@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Holqi Legal</title>
+  <style>
+:root {
+  --bg: #f3ebe6;
+  --ink: #1a1512;
+  --muted: #8a7e76;
+  --coral: #e26d5a;
+  --accent: #2f6f7a;
+  --card: #ffffff;
+  --line: #eadfd6;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+}
+body {
+  background:
+    radial-gradient(circle at 85% 0%, rgba(226,109,90,0.18), transparent 42%),
+    radial-gradient(circle at 10% 70%, rgba(47,111,122,0.14), transparent 40%),
+    var(--bg);
+  min-height: 100vh;
+}
+.wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+.brand {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 8px;
+}
+h1 {
+  font-size: 2rem;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+.meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 22px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 22px 22px 8px;
+  box-shadow: 0 10px 28px rgba(26,21,18,0.06);
+}
+.card h2 {
+  font-size: 1.2rem;
+  margin-top: 1.6em;
+  color: var(--ink);
+}
+.card h3 {
+  font-size: 1.05rem;
+  margin-top: 1.2em;
+}
+.card p, .card li { color: var(--ink); }
+.card a { color: var(--accent); font-weight: 600; }
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 18px;
+  font-size: 0.92rem;
+}
+.card th, .card td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.card th { background: #faf6f3; }
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 18px 0 8px;
+}
+.nav a {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #f6b89a, var(--coral), var(--accent));
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+.footer {
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+code {
+  background: #faf6f3;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">Holqi</div>
+    <h1>Legal</h1>
+    <div class="meta">Terms of Service and Privacy Policy</div>
+    <div class="nav">
+      <a href="./holqi/terms/">Terms of Service</a>
+      <a href="./holqi/privacy/">Privacy Policy</a>
+    </div>
+    <div class="card">
+      <p>These documents describe Holqi (<code>com.holqi.qett</code>), a personal on-device try-on and wardrobe app.</p>
+    </div>
+  </div>
+</body>
+</html>
